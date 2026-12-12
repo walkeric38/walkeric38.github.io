@@ -6,7 +6,7 @@
   <title>Projects | Eric Walker</title>
   <meta name="description" content="PCB design, embedded systems, electronics, robotics, and software projects by Eric Walker.">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23172033'/%3E%3Cpath d='M15 17h34v9H26v7h19v8H26v7h23v9H15z' fill='white'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="styles.css?v=20261212b">
+  <link rel="stylesheet" href="styles.css?v=20261212c">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -73,8 +73,22 @@
       </article>
     </details>
     <details class="project-section" id="pcb-design" aria-labelledby="pcb-title">
-      <summary class="section-heading"><h2 id="pcb-title">PCB Design</h2><span class="meta">3 boards</span></summary>
+      <summary class="section-heading"><h2 id="pcb-title">PCB Design</h2><span class="meta">4 boards</span></summary>
       <div class="board-grid">
+        <article id="board-4" class="board-card board-feature">
+          <p class="label">PCB Design · Board 4</p>
+          <h3>4 Layer VRM Characterizer Board</h3>
+          <p>I designed and assembled a four-layer PCB to estimate a voltage source’s Thévenin resistance by measuring how its output voltage changes under load.</p>
+          <p>I reused the ATmega328P and USB-to-serial circuit from my custom Arduino Uno. The microcontroller sets the load current through an MCP4725 DAC, an op-amp, and a MOSFET. An ADS1115 ADC measures the source voltage and the voltage across a selectable 1 Ω or 10 Ω sense resistor. The firmware uses these readings to calculate the change in voltage per amp of load current.</p>
+          <p>To check the board’s accuracy, I set a waveform generator to 10 V DC. The board measured 52.5 Ω, about 5% above the generator’s nominal 50 Ω output resistance.</p>
+          <div class="board-gallery">
+            <figure><a href="assets/board-4-top.png" target="_blank" rel="noopener"><img src="assets/board-4-top.png" width="473" height="444" alt="Top of the assembled VRM board with the ATmega328P, screw terminal, and buzzer" loading="lazy"></a><figcaption>Assembled board · Top</figcaption></figure>
+            <figure><a href="assets/board-4-bottom.png" target="_blank" rel="noopener"><img src="assets/board-4-bottom.png" width="475" height="444" alt="Underside of the VRM board with surface-mount components and four LEDs" loading="lazy"></a><figcaption>Assembled board · Bottom</figcaption></figure>
+            <figure><a href="assets/board-4-top-layout.png" target="_blank" rel="noopener"><img src="assets/board-4-top-layout.png" width="475" height="468" alt="Altium top layer showing routing around the microcontroller and connectors" loading="lazy"></a><figcaption>Altium layout · Top layer</figcaption></figure>
+            <figure><a href="assets/board-4-bottom-layout.png" target="_blank" rel="noopener"><img src="assets/board-4-bottom-layout.png" width="475" height="475" alt="Altium bottom layer showing copper fill, vias, and signal traces" loading="lazy"></a><figcaption>Altium layout · Bottom layer</figcaption></figure>
+          </div>
+          <div class="report-area"><span class="label">Lab report</span><a class="button-link" href="assets/board-4-report.pdf" target="_blank" rel="noopener">View Board 4 Report (PDF)</a></div>
+        </article>
         <article id="custom-arduino" class="board-card board-feature">
           <p class="label">PCB Design · Board 3</p>
           <h3>Custom Arduino Uno</h3>
@@ -84,7 +98,7 @@
             <figure><a href="assets/custom-arduino-assembled.png" target="_blank" rel="noopener"><img src="assets/custom-arduino-assembled.png" width="593" height="473" alt="Assembled custom Arduino Uno board with microcontroller, USB connector, power input, headers, and labeled test points" loading="lazy"></a><figcaption>Assembled custom Arduino Uno</figcaption></figure>
             <figure><a href="assets/custom-arduino-layout.png" target="_blank" rel="noopener"><img src="assets/custom-arduino-layout.png" width="588" height="470" alt="Custom Arduino PCB layout showing component placement, signal routing, and bottom ground plane" loading="lazy"></a><figcaption>PCB layout and ground plane</figcaption></figure>
           </div>
-          <div class="report-area"><span class="label">Lab report</span><span class="report-pending">PDF coming soon</span></div>
+          <div class="report-area"><span class="label">Lab report</span><a class="button-link" href="assets/board-3-report.pdf" target="_blank" rel="noopener">View Board 3 Report (PDF)</a></div>
         </article>
         <article id="board-2" class="board-card board-feature">
           <p class="label">PCB Design · Board 2</p>
