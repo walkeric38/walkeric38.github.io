@@ -158,7 +158,13 @@ figure a:hover { border-color: var(--accent); }
 .board-gallery img { height: 100%; object-fit: contain; }
 :is(#board-2, #board-4) .board-gallery { max-width: 800px; margin-inline: auto; }
 :is(#board-2, #board-4) figure a { aspect-ratio: 1; }
-.capstone-story figure a, #board-1 figure a { aspect-ratio: 16/10; }
+.capstone-overview a, #board-1 figure a { aspect-ratio: 16/10; }
+.capstone-hardware figure:first-child a { aspect-ratio: 1280/929; }
+.capstone-hardware figure:last-child a { aspect-ratio: 1; }
+.capstone-hardware figure:last-child img { object-fit: cover; object-position: center 67%; }
+@media (min-width: 601px) {
+  .capstone-hardware .board-gallery { grid-template-columns: minmax(0, 1280fr) minmax(0, 929fr); }
+}
 .stella-render a, .capstone-overview figure:last-child a { background: white; }
 figcaption { margin-top: 10px; }
 .button-link { display: inline-flex; padding: 7px 15px; border: var(--rule); border-radius: 6px; font-size: .9rem; }
