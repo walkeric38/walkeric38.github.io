@@ -90,6 +90,19 @@ article .label { margin-bottom: 8px; }
   mask-image: linear-gradient(90deg,transparent,black 21% 79%,transparent);
 }
 .portrait svg { position: absolute; width: 100%; color: #306344; }
+.signals { display: none; }
+@media (min-width: 761px) and (prefers-reduced-motion: no-preference) {
+  .signals { display: inline; stroke: var(--accent); stroke-dasharray: 17 260; }
+  .signals path { animation: trace-signal 7.2s linear infinite; }
+  .signals > path + path { animation-delay: -3.6s; }
+  .signals g path { animation-direction: reverse; animation-delay: -2.8s; }
+  .signals g path + path { animation-delay: -6.4s; }
+  @keyframes trace-signal {
+    0% { stroke-dashoffset: 18; opacity: 0; }
+    6%, 25% { opacity: .9; }
+    36%, 100% { stroke-dashoffset: -150; opacity: 0; }
+  }
+}
 .portrait img { position: relative; width: 54%; aspect-ratio: 4/5; object-fit: cover; object-position: center 25%; border: var(--rule); border-radius: var(--radius); }
 #selected { display: flex; align-items: center; gap: 20px; font-size: 1.35rem; margin-bottom: 18px; }
 #selected::after { content: ''; flex: 1; border-top: var(--rule); }
@@ -103,7 +116,7 @@ article .label { margin-bottom: 8px; }
 .work a:is(:hover,:focus-visible), .section-heading:hover { background: var(--raised); border-color: var(--accent); }
 .work img { height: clamp(122px, 18vh, 196px); object-fit: cover; border-bottom: var(--rule); }
 .work a:first-child img { object-position: 50% 83%; }
-.work .vrm-photo { object-fit: contain; background: var(--canvas); }
+.work .board-photo { object-fit: contain; background: var(--canvas); }
 .work div { position: relative; padding: 16px 18px 18px; }
 .work div::after { content: '↗'; position: absolute; right: 18px; top: 12px; font-size: 18px; }
 .work .label, .spec { display: block; font-size: .75rem; letter-spacing: .02em; }
