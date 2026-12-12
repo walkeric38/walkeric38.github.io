@@ -103,6 +103,7 @@ article .label { margin-bottom: 8px; }
 .work a:is(:hover,:focus-visible), .section-heading:hover { background: var(--raised); border-color: var(--accent); }
 .work img { height: clamp(122px, 18vh, 196px); object-fit: cover; border-bottom: var(--rule); }
 .work a:first-child img { object-position: 50% 83%; }
+.work .vrm-photo { object-fit: contain; background: var(--canvas); }
 .work div { position: relative; padding: 16px 18px 18px; }
 .work div::after { content: '↗'; position: absolute; right: 18px; top: 12px; font-size: 18px; }
 .work .label, .spec { display: block; font-size: .75rem; letter-spacing: .02em; }
@@ -139,17 +140,20 @@ article .label { margin-bottom: 8px; }
 .project-section :is(.board-card,.rows article) { border: none; }
 .project-section :is(.board-grid,.rows) { gap: 0; }
 .project-section article + article { border-top: var(--rule); border-radius: 0 0 var(--radius) var(--radius); }
+.board-grid .board-card + .board-card { border-top: 2px solid #52645b; }
 .capstone-intro { grid-template-columns: 1.5fr 1fr; align-items: start; }
 .capstone-role { padding: var(--gap); background: var(--raised); }
 .capstone-role h4, li::marker { color: var(--accent); }
 ul { margin: 12px 0 0; padding-left: 20px; }
 li + li { margin-top: 8px; }
-.capstone-explanation, .capstone-hardware, .report-area {
+.capstone-explanation, .capstone-hardware {
   margin-top: 28px;
   padding-top: 24px;
   border-top: var(--rule);
 }
-.report-area { justify-content: space-between; flex-wrap: wrap; }
+.report-area { margin-top: 20px; flex-wrap: wrap; }
+.report-area .button-link { align-items: center; gap: 8px; background: var(--raised); }
+.report-area .button-link:hover { border-color: var(--accent); }
 .report-area .label { margin: 0; }
 .board-gallery { margin-top: var(--gap); }
 figure a { display: block; background: var(--canvas); border: var(--rule); border-radius: 6px; overflow: hidden; }
