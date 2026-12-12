@@ -6,14 +6,13 @@
   <title>Eric Walker | Electrical &amp; Computer Engineering</title>
   <meta name="description" content="Eric Walker is an Electrical and Computer Engineering student at the University of Colorado Boulder graduating in May 2027.">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23172033'/%3E%3Cpath d='M15 17h34v9H26v7h19v8H26v7h23v9H15z' fill='white'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=20261212">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <nav class="nav" aria-label="Primary navigation">
-      <a class="brand" href="index.html">Eric Walker</a>
-      <button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <a class="brand" href="index.html"><svg aria-hidden="true" width="32" height="24" viewBox="0 0 32 24"><path d="M0 13h7l4-10 7 18 4-13 3 5h7" stroke="currentColor" fill="none" stroke-width="2.5" stroke-linejoin="round"/></svg>Eric Walker</a>
       <div class="nav-links">
         <a href="index.html" aria-current="page">Home</a>
         <a href="research.html">Research</a>
@@ -24,21 +23,56 @@
   </header>
   <main id="main">
     <section class="hero">
-      <div>
+      <div class="intro">
         <p class="label">Electrical &amp; Computer Engineering</p>
         <h1>Eric Walker</h1>
-        <p class="lead">I’m an Electrical and Computer Engineering student at the University of Colorado Boulder, graduating in May 2027. I’m looking for full-time opportunities in embedded systems, electronics, and hardware design.</p>
-        <div class="links home-links" aria-label="Explore my work">
-          <a class="button-link" href="research.html">Colorado Space Grant Research</a>
-          <a class="button-link" href="projects.html#capstone">Neural Amp Modeling Amplifier Capstone</a>
-          <a class="button-link" href="projects.html#pcb-design">PCB Design Projects</a>
+        <p class="lead">I design circuit boards and write embedded firmware for environmental sensors and audio hardware.</p>
+        <p class="availability">I graduate from CU Boulder in May 2027 and am seeking a full-time role in embedded systems or hardware design.</p>
+        <div class="contact">
+          <a href="mailto:walkeric38@gmail.com"><svg width="17" height="16" viewBox="0 0 20 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="1" width="18" height="14" rx="2"/><path d="m2 3 8 6 8-6"/></svg>Email me</a>
+          <a href="https://www.linkedin.com/in/eric-walker38" target="_blank" rel="noopener"><b aria-hidden="true">in</b>LinkedIn</a>
         </div>
-        <img class="university-logo" src="assets/cu-boulder-logo.png" width="750" height="164" alt="University of Colorado Boulder">
       </div>
-      <div class="portrait-column">
-        <img class="portrait-slot" src="assets/eric-walker-portrait.webp" width="800" height="1200" alt="Eric Walker standing beside a tree" fetchpriority="high">
-        <a class="linkedin-button" href="https://www.linkedin.com/in/eric-walker38" target="_blank" rel="noopener">Connect on LinkedIn</a>
+      <div class="portrait">
+        <svg aria-hidden="true" viewBox="0 0 480 300" fill="none" stroke="currentColor">
+          <g id="routes">
+            <path d="M0 172h66l85-85h80M44 188h34l86-86h75M12 212h65l94-94h65M93 216l84-84h28M36 119h46l64-64h96M95 82l43-43h100M38 136h48l67-67h47"/>
+            <g stroke-width="2"><circle cx="44" cy="188" r="4"/><circle cx="93" cy="216" r="4"/><circle cx="36" cy="119" r="4"/><circle cx="95" cy="82" r="4"/></g>
+          </g>
+          <use href="#routes" transform="rotate(180 240 150)"/>
+        </svg>
+        <img src="assets/eric-walker-portrait.webp" width="800" height="1200" alt="Eric Walker" fetchpriority="high">
       </div>
+    </section>
+    <section aria-labelledby="selected">
+      <h2 id="selected">Selected projects</h2>
+      <div class="work">
+        <a href="research.html#monitoring-pod">
+          <img src="assets/fred-hardware.webp" alt="">
+          <div>
+            <span class="label">Colorado Space Grant</span>
+            <h3>FRED field recorder</h3>
+            <span class="spec">ESP32-S3 · GPS · Modbus</span>
+          </div>
+        </a>
+        <a href="projects.html#capstone">
+          <img src="assets/capstone-carrier.webp" alt="">
+          <div>
+            <span class="label">Senior capstone</span>
+            <h3>Neural modeling guitar amp</h3>
+            <span class="spec">Daisy Seed3 · ESP32-S3 · LVGL</span>
+          </div>
+        </a>
+        <a href="projects.html#pcb-design">
+          <img src="assets/custom-arduino-assembled.png" alt="">
+          <div>
+            <span class="label">PCB design</span>
+            <h3>Custom Arduino Uno</h3>
+            <span class="spec">Altium · Switching noise</span>
+          </div>
+        </a>
+      </div>
+      <img class="university-logo" src="assets/cu-boulder-logo.png" width="750" height="164" alt="University of Colorado Boulder">
     </section>
   </main>
   <footer class="site-footer"><span>Eric Walker · Boulder, Colorado</span><a href="mailto:walkeric38@gmail.com">walkeric38@gmail.com</a></footer>

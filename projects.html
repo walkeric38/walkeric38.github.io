@@ -6,11 +6,21 @@
   <title>Projects | Eric Walker</title>
   <meta name="description" content="PCB design, embedded systems, electronics, robotics, and software projects by Eric Walker.">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23172033'/%3E%3Cpath d='M15 17h34v9H26v7h19v8H26v7h23v9H15z' fill='white'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=20261212">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header"><nav class="nav" aria-label="Primary navigation"><a class="brand" href="index.html">Eric Walker</a><button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false">☰</button><div class="nav-links"><a href="index.html">Home</a><a href="research.html">Research</a><a href="projects.html" aria-current="page">Projects</a><a href="resume.html">Résumé</a></div></nav></header>
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="brand" href="index.html"><svg aria-hidden="true" width="32" height="24" viewBox="0 0 32 24"><path d="M0 13h7l4-10 7 18 4-13 3 5h7" stroke="currentColor" fill="none" stroke-width="2.5" stroke-linejoin="round"/></svg>Eric Walker</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="research.html">Research</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="resume.html">Résumé</a>
+      </div>
+    </nav>
+  </header>
   <main id="main">
     <header class="page-header"><p class="label">Engineering portfolio</p><h1>Projects</h1><p class="lead">Capstone development, custom circuit boards, and embedded systems.</p></header>
     <details class="project-section" id="capstone" aria-labelledby="capstone-title">
@@ -63,7 +73,7 @@
       </article>
     </details>
     <details class="project-section" id="pcb-design" aria-labelledby="pcb-title">
-      <summary class="section-heading"><h2 id="pcb-title">PCB Design</h2></summary>
+      <summary class="section-heading"><h2 id="pcb-title">PCB Design</h2><span class="meta">3 boards</span></summary>
       <div class="board-grid">
         <article id="custom-arduino" class="board-card board-feature">
           <p class="label">PCB Design · Board 3</p>
@@ -102,7 +112,7 @@
       </div>
     </details>
     <details class="project-section" aria-labelledby="other-title">
-      <summary class="section-heading"><h2 id="other-title">Other Projects</h2></summary>
+      <summary class="section-heading"><h2 id="other-title">Other Projects</h2><span class="meta">Robotics</span></summary>
       <div class="rows">
         <article id="robot"><p class="label">Controls · March 2026</p><div><h3>Wi-Fi-Controlled Robot</h3><p>I built a bidirectional motor driver with MOSFETs and bipolar transistors. An Arduino Nano Every tracks encoder pulses to control how far the robot moves and turns, with wireless control through a web interface and a Raspberry Pi Pico joystick.</p></div></article>
         <article id="sumo-robot"><p class="label">Robotics · September 2025</p><div><h3>Sumo Robot</h3><p>Our three-person team combined a custom PCB, DC motors, and 3D-printed parts in a competition robot. I developed the Pico-based handheld controller that sent driving commands over infrared.</p></div></article>
